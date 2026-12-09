@@ -1,0 +1,46 @@
+{
+  "author": {
+    "id": "au-mwxfmuhq1j5p",
+    "keyId": "8ffff1ca5559",
+    "name": "Mimataer"
+  },
+  "category": "舰船",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "流浪者势力三艘舰船（克莱奥/斯堤克斯/塔尔塔罗斯）、三型勒克斯之矛、三型安提基特拉晶石与六项技能；含 Drifter 舰船树、独立武器图标；全部可在 LP 商店兑换。",
+  "displayName": "流浪者舰船树",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v0.3.1/evejs-xin-shi-li-chuan-0.3.1.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261130.x"
+  ],
+  "featured": false,
+  "highlights": [
+    "三艘流浪者舰船：克莱奥（护卫舰）、斯堤克斯（巡洋舰）、塔尔塔罗斯（战列舰），分别定位侦察、扫描与正面火力",
+    "三型勒克斯之矛能量炮：小型/中型/大型，适配对应舰船尺寸，使用安提基特拉晶石",
+    "三型安提基特拉晶石弹药：EM/热能/动能/爆炸四属性同伤，每枚 4,000 发耐久",
+    "六项新技能：流浪者护卫舰/巡洋舰/战列舰操作，以及小/中/大型勒克斯之矛操作",
+    "获取方式：全部 16 个类型加入 178 个公司的 LP 商店，用 LP + ISK 兑换，不需要蓝图制造",
+    "LP 参考价：舰船 5万/15万/50万 LP，武器 5千/1.5万/4万 LP，技能 2千-10万 LP，弹药与勒克斯火力系统 5千-1万 LP",
+    "客户端新增 Drifters 势力舰船树页，三艘船按护卫舰/巡洋舰/战列舰分组显示",
+    "武器图标、技能前置、信息页加成和客户端静态表由服务端启动时自动发布，客户端 build 3724492 可用"
+  ],
+  "history": [],
+  "id": "evejs-xin-shi-li-chuan",
+  "publishedAt": "2026-12-09",
+  "readme": [
+    "EveJS 模组：三艘流浪者舰船 + 三把勒克斯之矛（Lux Kontos）。"
+  ],
+  "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
+  "requiresRestart": true,
+  "sha256": "40b8536e3e2ff9ed45f487218dd18fc0d4cff29eabf0405dc92bd6e1be0795fe",
+  "sizeBytes": 105486,
+  "tags": [],
+  "version": "0.3.1"
+}
