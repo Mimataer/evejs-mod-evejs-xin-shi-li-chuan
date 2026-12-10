@@ -5,7 +5,7 @@
     "name": "Mimataer"
   },
   "category": "舰船",
-  "changelog": "修复了小型炮不能开火的问题",
+  "changelog": "对勒克斯之矛添加“换目标时重定向”，并对舰船属性略微调整",
   "conflicts": [],
   "delisted": false,
   "description": "流浪者势力三艘舰船（克莱奥/斯堤克斯/塔尔塔罗斯）、三型勒克斯之矛、三型安提基特拉晶石与六项技能；含 Drifter 舰船树、独立武器图标；全部可在 LP 商店兑换。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v0.3.2/evejs-xin-shi-li-chuan-0.3.2.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v0.3.3/evejs-xin-shi-li-chuan-0.3.3.zip"
     }
   ],
   "evejsVersions": [
@@ -23,6 +23,7 @@
   "featured": false,
   "highlights": [
     "三艘流浪者舰船：克莱奥（护卫舰）、斯堤克斯（巡洋舰）、塔尔塔罗斯（战列舰），分别定位侦察、扫描与正面火力",
+    "装配：克莱奥 200 CPU / 65 PG，斯堤克斯 425 / 1250，塔尔塔罗斯 750 / 17500；塔尔塔罗斯电容 9500 GJ / 540s",
     "三型勒克斯之矛能量炮：小型/中型/大型，适配对应舰船尺寸，使用安提基特拉晶石",
     "三型安提基特拉晶石弹药：EM/热能/动能/爆炸四属性同伤，每枚 4,000 发耐久",
     "六项新技能：流浪者护卫舰/巡洋舰/战列舰操作，以及小/中/大型勒克斯之矛操作",
@@ -33,14 +34,14 @@
   ],
   "history": [],
   "id": "evejs-xin-shi-li-chuan",
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-10",
   "readme": [
     "EveJS 模组：三艘流浪者舰船 + 三把勒克斯之矛（Lux Kontos）。"
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
   "requiresRestart": true,
-  "sha256": "e00d0af892bde42aed3e624000873dda658748f4e2bc35e98147726216e6bfcb",
-  "sizeBytes": 16795440,
+  "sha256": "64fcf96d2cbe3115ed664d81f0af01a824a0f768b0dbbf72de3d61a8c144d0d0",
+  "sizeBytes": 16800287,
   "tags": [],
-  "version": "0.3.2"
+  "version": "0.3.3"
 }
