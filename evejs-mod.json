@@ -5,16 +5,16 @@
     "name": "Mimataer"
   },
   "category": "舰船",
-  "changelog": "还原超雄蓝盾与破盾末日，三艘舰船尤尔节黑金涂装",
+  "changelog": "新增流浪者无畏",
   "conflicts": [],
   "delisted": false,
-  "description": "流浪者势力三艘舰船、武器、聚焦晶石、技能、YC121 涂装，以及超盾和自动末日武器；含 Drifter 舰船树、LP 商店和自动客户端数据导入。",
+  "description": "流浪者势力四艘舰船、四型能量炮、聚焦晶石、技能、YC121 涂装，以及超盾和自动末日武器；含 Drifter 舰船树、LP 商店和自动客户端数据导入。",
   "displayName": "流浪者舰船树",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.3.25/evejs-xin-shi-li-chuan-1.3.25.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.6.0/evejs-xin-shi-li-chuan-1.6.0.zip"
     }
   ],
   "evejsVersions": [
@@ -22,29 +22,23 @@
   ],
   "featured": false,
   "highlights": [
-    "三艘流浪者舰船：克莱奥（护卫舰）、斯堤克斯（巡洋舰）、塔尔塔罗斯（战列舰），分别定位侦察、扫描与正面火力",
-    "装配：克莱奥 200 CPU / 65 PG，斯堤克斯 425 / 1250，塔尔塔罗斯 750 / 17500；塔尔塔罗斯电容 9500 GJ / 540s",
-    "三型流浪者能量炮：短剑之辉（护卫）/圣光双刃曲剑（巡洋）/勒克斯之矛（战列），使用对应聚焦晶石",
-    "三型聚焦晶石：短剑之辉/圣光双刃曲剑/勒克斯之矛聚焦晶石，EM/热能/动能/爆炸四属性同伤，每枚 4,000 发耐久",
-    "六项新技能：流浪者护卫舰/巡洋舰/战列舰操作，以及短剑之辉/圣光双刃曲剑/勒克斯之矛操作",
-    "炮操作技能链：短剑之辉操作 V → 解锁圣光双刃曲剑操作；圣光双刃曲剑操作 V → 解锁勒克斯之矛操作",
+    "四艘流浪者舰船：克莱奥级（护卫舰）、斯堤克斯级（巡洋舰）、塔尔塔罗斯级（战列舰）、科库斯托级（无畏舰），分别定位侦察、扫描、正面火力与旗舰打击",
+    "四型流浪者能量炮：短剑之辉（护卫）/圣光双刃曲剑（巡洋）/勒克斯之矛（战列）/勒克斯弩炮（旗舰）",
+    "四型聚焦晶石：短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮聚焦晶石",
+    "八项新技能：流浪者护卫舰/巡洋舰/战列舰/无畏舰操作，以及短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮操作",
     "武器升级：流浪者火力系统（Drifter Firepower System），提升流浪者武器的射速和伤害",
-    "三型 YC121 尤尔节涂装：克莱奥/斯堤克斯/塔尔塔罗斯各一条，只进 LP 商店，不上市场",
-    "超盾与自动末日武器：三艘船独立超盾池，破盾时自动对最后攻击者触发一次末日武器；蓝盾第三层 UI 后续补",
-    "涂装 LP 参考价：克莱奥 20,000 LP + 50M ISK；斯堤克斯 50,000 LP + 120M ISK；塔尔塔罗斯 200,000 LP + 300M ISK",
-    "获取方式：全部 16 个类型加入 178 个公司的 LP 商店，用 LP + ISK 兑换，不需要蓝图制造",
-    "LP 参考价：舰船 5万/15万/50万 LP，武器 5千/1.5万/4万 LP，技能 2千-10万 LP，弹药与流浪者火力系统 5千-1万 LP"
+    "专属会战装备：“叛道者”强征型会战模块，“悖序之裂”虚空末日武器，只允许科库斯托级安装"
   ],
   "history": [],
   "id": "evejs-xin-shi-li-chuan",
-  "publishedAt": "2026-12-10",
+  "publishedAt": "2026-12-11",
   "readme": [
-    "EveJS 模组：三艘流浪者舰船 + 三型流浪者能量炮（Lux Kopis / Lux Xiphos / Lux Kontos）。"
+    "EveJS 模组：四艘流浪者舰船 + 四型流浪者能量炮（Lux Kopis / Lux Xiphos / Lux Kontos / Lux Ballistra）。"
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
   "requiresRestart": true,
-  "sha256": "e8bfd5c72c3fd8d17754063873bb358f84d441304d064e82998ea541458f5e5f",
-  "sizeBytes": 138366,
+  "sha256": "824fa3b32e1a3da1b58fc69a5855ecbe8a8017f3abadb93b7e99faefbd167dfb",
+  "sizeBytes": 11671180,
   "tags": [],
-  "version": "1.3.25"
+  "version": "1.6.0"
 }
