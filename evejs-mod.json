@@ -5,7 +5,7 @@
     "name": "Mimataer"
   },
   "category": "舰船",
-  "changelog": "新增流浪者无畏",
+  "changelog": "",
   "conflicts": [],
   "delisted": false,
   "description": "流浪者势力四艘舰船、四型能量炮、聚焦晶石、技能、YC121 涂装，以及超盾和自动末日武器；含 Drifter 舰船树、LP 商店和自动客户端数据导入。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.6.0/evejs-xin-shi-li-chuan-1.6.0.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.6.1/evejs-xin-shi-li-chuan-1.6.1.zip"
     }
   ],
   "evejsVersions": [
@@ -27,7 +27,8 @@
     "四型聚焦晶石：短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮聚焦晶石",
     "八项新技能：流浪者护卫舰/巡洋舰/战列舰/无畏舰操作，以及短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮操作",
     "武器升级：流浪者火力系统（Drifter Firepower System），提升流浪者武器的射速和伤害",
-    "专属会战装备：“叛道者”强征型会战模块，“悖序之裂”虚空末日武器，只允许科库斯托级安装"
+    "专属会战装备：“叛道者”强征型会战模块，“悖序之裂”虚空末日武器，只允许科库斯托级安装",
+    "所有内容均加入lp商店"
   ],
   "history": [],
   "id": "evejs-xin-shi-li-chuan",
@@ -37,8 +38,8 @@
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
   "requiresRestart": true,
-  "sha256": "824fa3b32e1a3da1b58fc69a5855ecbe8a8017f3abadb93b7e99faefbd167dfb",
-  "sizeBytes": 11671180,
+  "sha256": "c9c115845a2576ff9243fa56a4428212de37cb2ba7d873ab22659d6b0e3d19c2",
+  "sizeBytes": 183831,
   "tags": [],
-  "version": "1.6.0"
+  "version": "1.6.1"
 }
