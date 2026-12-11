@@ -5,7 +5,7 @@
     "name": "Mimataer"
   },
   "category": "舰船",
-  "changelog": "",
+  "changelog": "修复全新安装/覆盖更新后 state 目录缺失导致图标、LP 商店、客户端静态表不导入；LP 报价改为运行时内存合并，旗舰内容首次启动即生效。",
   "conflicts": [],
   "delisted": false,
   "description": "流浪者势力四艘舰船、四型能量炮、聚焦晶石、技能、YC121 涂装，以及超盾和自动末日武器；含 Drifter 舰船树、LP 商店和自动客户端数据导入。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.6.2/evejs-xin-shi-li-chuan-1.6.2.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.6.3/evejs-xin-shi-li-chuan-1.6.3.zip"
     }
   ],
   "evejsVersions": [
@@ -43,8 +43,8 @@
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
   "requiresRestart": true,
-  "sha256": "d80af3452560177e9a820b09dd659b10829d1fd6730428a3309f2e2e6462a9ef",
-  "sizeBytes": 19184537,
+  "sha256": "13859ab687a08b671e370e72882478a67fd63c43e4d195ba9afe06db35e9fd14",
+  "sizeBytes": 180599,
   "tags": [],
-  "version": "1.6.2"
+  "version": "1.6.3"
 }
