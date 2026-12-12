@@ -5,7 +5,7 @@
     "name": "Mimataer"
   },
   "category": "舰船",
-  "changelog": "修复全新安装/覆盖更新后 state 目录缺失导致图标、LP 商店、客户端静态表不导入；LP 报价改为运行时内存合并，旗舰内容首次启动即生效。",
+  "changelog": "优化lp兑换比例，修复流浪者炮台指向问题",
   "conflicts": [],
   "delisted": false,
   "description": "流浪者势力四艘舰船、四型能量炮、聚焦晶石、技能、YC121 涂装，以及超盾和自动末日武器；含 Drifter 舰船树、LP 商店和自动客户端数据导入。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.6.3/evejs-xin-shi-li-chuan-1.6.3.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.6.5/evejs-xin-shi-li-chuan-1.6.5.zip"
     }
   ],
   "evejsVersions": [
@@ -32,19 +32,19 @@
     "炮操作技能链：短剑之辉操作 V → 解锁圣光双刃曲剑操作；圣光双刃曲剑操作 V → 解锁勒克斯之矛操作；勒克斯之矛操作 V → 解锁勒克斯弩炮操作",
     "舰船技能链：流浪者护卫舰操作 III → 巡洋舰操作 III → 战列舰操作 V → 无畏舰操作",
     "武器升级：流浪者火力系统（Drifter Firepower System），提升流浪者武器的射速和伤害",
-    "专属会战装备：“叛道者”强征型会战模块（901402），只允许科库斯托级安装，120000 PG / 110 CPU；激活期间 +880% 炮台伤害、+75% 跟踪、+150% 护盾回充量/装甲维修量、护盾回充器/装甲维修器周期 -50%、+480% 扫描分辨率、60 秒一轮、消耗 250 锶包合物/轮；信息页显示伤害/跟踪/护盾回充/维修转速/扫描五项；另配“悖序之裂”虚空末日武器（901403），四属性各 50 万，5 分钟 CD",
+    "专属会战装备：“叛道者”强征型会战模块（901402），只允许科库斯托级安装，120000 PG / 110 CPU；激活期间 +880% 炮台伤害、+75% 跟踪、+150% 护盾回充量/装甲维修量、护盾回充器/装甲维修器周期 -50%、+480% 扫描分辨率、60 秒一轮、消耗 50 锶包合物/轮；信息页显示伤害/跟踪/护盾回充/维修转速/扫描五项；另配“悖序之裂”虚空末日武器（901403），四属性各 50 万，5 分钟 CD",
     "901402/901403 图标：901402 使用原生会战装备图标，901403 使用 G 族末日图标，不再单独加势力标签"
   ],
   "history": [],
   "id": "evejs-xin-shi-li-chuan",
-  "publishedAt": "2026-12-11",
+  "publishedAt": "2026-12-12",
   "readme": [
     "EveJS 模组：四艘流浪者舰船 + 四型流浪者能量炮（Lux Kopis / Lux Xiphos / Lux Kontos / Lux Ballistra）。"
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
   "requiresRestart": true,
-  "sha256": "13859ab687a08b671e370e72882478a67fd63c43e4d195ba9afe06db35e9fd14",
-  "sizeBytes": 180599,
+  "sha256": "1bb1045c15e818a8402eefa84d500b4ac8b2790f8f1e0e4a823c147cf6bf5108",
+  "sizeBytes": 182254,
   "tags": [],
-  "version": "1.6.3"
+  "version": "1.6.5"
 }
