@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.7.0/evejs-xin-shi-li-chuan-1.7.0.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.7.2/evejs-xin-shi-li-chuan-1.7.2.zip"
     }
   ],
   "evejsVersions": [
@@ -26,8 +26,6 @@
     "拉冬暴君级（Ladon Tyrannos-class，掠夺舰 901005）：塔尔塔罗斯级的掠夺版，使用 `graphicID 28117 / jb1_t2`；group 900（Marauder）、isisGroupID 26（当前自定义树仍平铺在战列舰下，掠夺分支待客户端树代码补丁）；**4 门炮 / 7 高槽 / 6 低槽**，护盾 18500 / 装甲 7000 / CPU 6900 / PG 18200（比塔尔塔罗斯略强）；需要**原生 Marauders（掠夺舰操作）III（28667）**；可装**原生 Bastion Module I（33400）**；LP **75 万 + 5 亿 ISK**，YC121 皮肤 **60 万 LP + 12 亿 ISK**，超盾 30 万",
     "角色加成：塔尔塔罗斯 伤害 **100%**、跟踪 **60%**、护盾回充 **150%**；拉冬暴君保持 **150/75/200**，并额外有**大型微型跳跃引擎重启延迟 -90%**；克莱奥护盾回充 **75%**，斯堤克斯 **100%**（塔尔塔罗斯战列 DPS 会按伤害加成下降约 17%，拉冬暴君另有 4 门炮限制）",
     "装配：克莱奥级 200 CPU / 65 PG，斯堤克斯级 425 / 1250，塔尔塔罗斯级 750 / 17500，科库斯托 1150 / 580000；科库斯托电容 75000 GJ / 1620s（27 分），6 高 8 中 6 低、4 炮位，可装专属会战装备（901402）与专属末日武器（901403）",
-    "舰体模板：A 族无畏 Revelation；跳跃引擎 15 ly、氧同位素燃料 3000/ly（15 ly 跳一次 45,000 单位）、舰队机库 150,000 m3、维护舱 15,000,000 m3、燃料舱 15,000 m3；锁定上限 7、签名 11,100、扫描分辨率 80、锁定距离 175 km、货舱 5,750 m3",
-    "惯性调整 0.0137；装甲/结构四抗 50%",
     "四型流浪者能量炮：短剑之辉（护卫）/圣光双刃曲剑（巡洋）/勒克斯之矛（战列）/勒克斯弩炮（旗舰），使用对应聚焦晶石",
     "四型聚焦晶石：短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮聚焦晶石，EM/热能/动能/爆炸四属性同伤，每枚 4,000 发耐久",
     "八项新技能：流浪者护卫舰/巡洋舰/战列舰/无畏舰操作，以及短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮操作；拉冬暴君级直接使用**原生 Marauders 技能**，不新增自制技能",
@@ -37,14 +35,14 @@
   ],
   "history": [],
   "id": "evejs-xin-shi-li-chuan",
-  "publishedAt": "2026-12-13",
+  "publishedAt": "2026-12-14",
   "readme": [
     "EveJS 模组：四艘流浪者舰船 + 拉冬暴君级掠夺版 + 四型流浪者能量炮（Lux Kopis / Lux Xiphos / Lux Kontos / Lux Ballistra）。"
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
   "requiresRestart": true,
-  "sha256": "65b3d79c4356b77db1933e2c8334d8960d910fe4df0c122046c710abbb3eaa44",
-  "sizeBytes": 321731,
+  "sha256": "e92dff476de47b49cac1e9ef84b094d781d9677f5664f971e9906a63102e2599",
+  "sizeBytes": 317980,
   "tags": [],
-  "version": "1.7.0"
+  "version": "1.7.2"
 }
