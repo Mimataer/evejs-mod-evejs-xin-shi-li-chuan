@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.8.1/evejs-xin-shi-li-chuan-1.8.1.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.8.4/evejs-xin-shi-li-chuan-1.8.4.zip"
     }
   ],
   "evejsVersions": [
@@ -35,14 +35,14 @@
   ],
   "history": [],
   "id": "evejs-xin-shi-li-chuan",
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-16",
   "readme": [
     "EveJS 模组：四艘流浪者舰船 + 拉冬暴君级掠夺版 + 四型流浪者能量炮（Lux Kopis / Lux Xiphos / Lux Kontos / Lux Ballistra）。"
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
   "requiresRestart": true,
-  "sha256": "e1150b8982b2174d25e72c31afa1e49ea50897f546ab529425c9ebf21607810a",
-  "sizeBytes": 323483,
+  "sha256": "8aa14fca279c9ab6bb556554d725218336971a4fbb67f28c868a910a8da51334",
+  "sizeBytes": 37035423,
   "tags": [],
-  "version": "1.8.1"
+  "version": "1.8.4"
 }
